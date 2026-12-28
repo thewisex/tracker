@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Kali Usage Tracker - Domain Capture",
+  "version": "1.0.0",
+  "description": "Send active website domains to your local Kali Usage Tracker.",
+  "permissions": [
+    "tabs",
+    "windows",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:38942/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Kali Usage Tracker"
+  }
+}

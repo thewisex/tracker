@@ -1,0 +1,7 @@
+{
+  "uuid": "kali-usage-tracker@local",
+  "name": "Kali Usage Tracker",
+  "description": "Provides focused application names to the local Kali Usage Tracker on Wayland.",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49", "50"]
+}
